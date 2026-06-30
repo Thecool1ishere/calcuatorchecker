@@ -1,0 +1,20 @@
+[
+    {
+        "time": 5,
+        "name": "TES",
+        "status": "Loss",
+        "revealed_tiles": 77
+    },
+    {
+        "time": 22,
+        "name": "KJ",
+        "status": "Loss",
+        "revealed_tiles": 38
+    },
+    {
+        "time": 0,
+        "name": "EZ",
+        "status": "Loss",
+        "revealed_tiles": 2
+    }
+]
